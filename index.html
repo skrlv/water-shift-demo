@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#09594e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Демо для «Хехцирский лес» · Переносы доставки</title>
+<meta name="description" content="Предложите перенос и выберите ответ за покупателя. Учебные заказы без реальных отправок.">
+<meta property="og:title" content="Переносы доставки · Демо для «Хехцирский лес»">
+<meta property="og:description" content="Предложите перенос и выберите ответ за покупателя. Все действия учебные.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2309594e'/%3E%3Cpath d='M10 20l7 7 13-14' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#202923;font:16px/1.45 Arial,sans-serif;--c:#09594e;--p:#d6eee6}main{max-width:1130px;margin:auto;padding:0 28px 32px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:20px 0;border-bottom:1px solid #d6dbd5}strong{font-size:23px;letter-spacing:-.7px;color:var(--c)}small,label{display:block;color:#536057;font-size:14px}button,select,input{font:inherit;max-width:100%;border:1px solid #ced5ce;border-radius:9px;background:white;color:inherit;padding:11px 15px;min-height:46px;cursor:pointer;transition:.17s}button:hover{transform:translateY(-2px);border-color:var(--c)}button:active{transform:scale(.98)}label:focus-within span,button:focus-visible,select:focus-visible{outline:3px solid #e49c37}button.primary{background:var(--c);color:white;border-color:transparent;font-weight:bold}h1,h2,p{margin:0}h1{font:600 clamp(30px,4vw,46px)/1.1 Arial;letter-spacing:-1.6px}h2{font-size:23px;letter-spacing:-.6px;line-height:1.15}nav{margin:22px 0 18px}nav small{margin-top:8px}.grid{display:grid;grid-template-columns:36% 1fr;gap:20px;align-items:start}article,aside{background:white;border:1px solid #dde2dc;border-radius:17px;overflow:hidden;min-width:0}aside{padding:18px 12px}aside>.row{padding:2px 9px 16px}aside button{text-align:left;width:100%;margin:3px 0;border-color:transparent;padding:15px}aside b{display:block;font-size:17px;margin:5px 0}aside button[aria-pressed=true]{background:var(--p);border-color:var(--c)}em{font:600 13px Arial;color:#98411a}em.good{color:#1f7053}.hero{background:var(--p);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--c)}.hero small{color:inherit}h2{margin:9px 0}svg,.hero img{width:36%;max-height:116px;object-fit:contain;flex-shrink:0;border-radius:10px}.body{padding:16px 23px}p{margin:9px 0 16px}select{display:block;width:100%;margin:6px 0 12px}blockquote{margin:14px 0;padding:14px 18px;border-left:3px solid var(--c);background:#f6f7f4}footer{margin:22px 0 0;color:#556058;font-size:14px}details{margin-top:20px;border-top:1px solid #ddd;padding-top:14px}summary{cursor:pointer}details p{font-size:14px;margin:8px 0}#panel{animation:enter .25s ease-out}@keyframes enter{from{opacity:.2;transform:translateY(4px)}}@media(max-width:760px){main{padding:0 14px 20px}.grid{display:flex;flex-direction:column;gap:12px}article,aside{width:100%}aside{padding:10px}aside button{padding:10px}aside b{font-size:15px;margin:1px 0}aside>.row{padding-bottom:6px}nav{margin:18px 0}.hero,.body{padding:17px}h2{font-size:20px}.body button{width:100%}header{padding:12px 0}strong{font-size:20px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+html{-webkit-text-size-adjust:100%}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header .row{font-variant-numeric:tabular-nums}
+button,select,summary{touch-action:manipulation}button{font-size:16px}
+#clock{font-weight:700;color:var(--c)}#count{font-size:14px;color:var(--c)}
+nav{align-items:flex-start}nav small{max-width:620px;font-size:15px}
+#panel,.grid{scroll-margin-top:8px}summary{min-height:42px}details{margin-top:14px}
+.body>.row:first-child{margin-bottom:15px}
+.body .row>button{flex-grow:1}.body .transfer{margin-top:12px}
+.body .hint{margin-top:12px;font-size:14px;color:#4a5a55}
+.body .hint button{margin-top:8px}blockquote{font-size:16px}
+aside button{display:block}
+.hero img{height:128px;object-fit:contain}
+label.upload{position:relative;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid #bcc6bf;border-radius:9px}
+.upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;min-height:0}
+.upload:focus-within{outline:3px solid #e49c37}
+.hero small{font-size:13px}#guide{margin-top:6px}
+@media(max-width:760px){
+header{gap:9px}header .row{width:100%;gap:8px;justify-content:flex-end}#clock{margin-right:auto}
+header button{padding:9px 13px;font-size:15px;min-height:44px}
+header>div:first-child{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;justify-content:space-between;width:100%}
+header small{font-size:13px}
+main{padding:0 12px 16px;max-width:580px}nav{gap:6px;margin:14px 0}
+h1{font-size:clamp(25px,7.4vw,34px);letter-spacing:-1px}nav small{font-size:14px}
+article{order:-1}.hero,.body{padding:14px}.hero{font-size:14px;gap:4px}.hero h2{margin:5px 0}
+.hero svg{width:28%;max-height:86px}.hero img{max-height:120px;width:38%}
+.body>.row:first-child{margin-bottom:10px}.body .row{gap:8px}
+.body .row b{font-size:15px}blockquote{margin:12px 0;padding:10px 12px;font-size:15px}
+.body .hint{font-size:13px;margin-top:7px}.body .transfer{margin-top:9px}
+select{font-size:16px}aside button{min-height:64px}
+#count{font-size:13px}details{padding-top:9px}details summary{display:list-item;min-height:36px}
+}
+@media(max-width:355px){header button{padding:8px 9px}header .row{gap:5px}header small{font-size:12px}strong{font-size:17px}.hero h2{font-size:18px}.body{padding:12px}#clock{font-size:15px}button{font-size:15px}}
+</style></head>
+<body><main><header><div><strong>Хехцирский лес</strong><small>Демо · Хабаровск</small></div>
+<div class="row"><b id="clock"></b><button onclick="advance()">+15 минут</button><button onclick="resetDemo()">Сбросить</button></div></header>
+<nav><div><h1>Переносы доставки</h1><small id="guide">Предложите перенос и выберите ответ за покупателя.</small></div><b id="count" aria-live="polite"></b></nav>
+<noscript>Для работы демо включите JavaScript в браузере.</noscript>
+<div class="grid"><aside id="list" aria-label="Очередь смены"></aside><article id="panel" aria-live="polite"></article></div>
+<footer>Демонстрация для «Хехцирский лес» · Заказы вымышлены. Никаких реальных сообщений или звонков. При обновлении страницы смена начнётся заново.</footer></main>
+<script>
+'use strict';
+const config={"title": "Переносы доставки", "owner": "Диспетчер", "senior": "Старший диспетчер", "seq": 420, "states": ["Назначить интервал", "Ждём ответ", "Интервал согласован"], "finish": "Новое время доставки"}
+const rows=[["Маршрут 04", "3 бутыли · План 14:00–15:00", 885], ["Маршрут 07", "2 бутыли · План 15:00–16:00", 910], ["Маршрут 12", "5 бутылей · План 15:00–16:00", 925]]
+const art="<svg viewBox=\"0 0 200 140\" aria-hidden=\"true\"><path d=\"M8 103H192\" stroke=\"#80b2a3\" stroke-width=\"3\"/><rect x=\"16\" y=\"27\" width=\"104\" height=\"72\" rx=\"8\" fill=\"#147463\"/><path fill=\"#369680\" d=\"M125 49h30l28 31v20h-58Z\"/><path fill=\"white\" d=\"M132 56h20l17 20h-37Z M68 40Q39 77 68 82Q97 77 68 40\"/><circle cx=\"44\" cy=\"101\" r=\"15\" fill=\"#173e39\"/><circle cx=\"44\" cy=\"101\" r=\"6\" fill=\"white\"/><circle cx=\"151\" cy=\"101\" r=\"15\" fill=\"#173e39\"/><circle cx=\"151\" cy=\"101\" r=\"6\" fill=\"white\"/></svg>"
+
+
+const el=id=>document.getElementById(id)
+const fmt=m=>(m>=1440?'День '+(Math.floor(m/1440)+1)+' · ':'')+String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0')
+let now,idx,orders
+function resetDemo(){
+  if(orders)for(const x of orders)if(x.photo)URL.revokeObjectURL(x.photo)
+  now=900;idx=0
+  orders=rows.map(([name,info,due],j)=>({name,info,due,num:config.seq+j,step:0,log:[],owner:config.owner+' '+(j%2+1),rev:0,option:0}))
+  render();window.scrollTo(0,0)
+}
+function advance(){now+=15;render()}
+function pick(i){idx=i;render();if(innerWidth<761)window.scrollTo(0,0)}
+function btn(a,t,p=false){return '<button class="'+(p?'primary':'')+'" onclick="change('+a+')">'+t+'</button>'}
+function choice(o,opts,title){
+  return '<label>'+title+'<select onchange="orders[idx].option=this.selectedIndex;render()">'+opts.map((x,i)=>'<option '+(i===o.option?'selected':'')+'>'+x+'</option>').join('')+'</select></label>'
+}
+function change(action){
+  const o=orders[idx],log=s=>o.log.unshift(fmt(now)+' · '+s)
+  if(action===3){o.owner=config.senior;log('Передано старшему сотруднику')}
+
+  if(action===0){o.step=1;o.due=now+15;o.slot=intervals()[o.option];log('Предложено время '+o.slot)}
+  if(action===1){o.step=2;log('Подтверждено время '+o.slot)}
+  if(action===2){o.step=0;o.due=now+10;o.option=(o.option+1)%3;log('Покупатель просит другое время')}
+
+  if(action===4){o.due=now+15;log('Повторное напоминание о согласовании')}
+
+  render()
+  if(innerWidth<=760 && el('panel').getBoundingClientRect().top<0)el('panel').scrollIntoView()
+}
+
+function intervals(){
+  const start=Math.max(16,Math.floor(now/60)+1)*60
+  return [0,120,240].map(m=>fmt(start+m)+'–'+fmt(start+m+120))
+}
+
+function render(){
+  const o=orders[idx],pending=orders.filter(x=>x.step!==2),late=pending.filter(x=>x.due<=now),wait=o.due<=now
+  el('clock').textContent=fmt(now);el('count').textContent='Завершено '+(3-pending.length)+' из 3'
+  el('list').innerHTML='<div class="row"><b>Очередь смены</b><em>Пора проверить · '+late.length+'</em></div>'+orders.map((x,i)=>'<button aria-pressed="'+(idx===i)+'" onclick="pick('+i+')"><div class="row"><small>№ '+x.num+'</small><em class="'+(x.step===2||x.due>now?'good':'')+'">'+(x.step===2?'Готово':x.due<=now?'Пора · '+fmt(x.due):'До '+fmt(x.due))+'</em></div><b>'+x.name+'</b><small>'+config.states[x.step]+'</small></button>').join('')
+  let body=''
+  if(o.step===2){
+    body='<p>'+config.finish+(o.slot?' '+o.slot:'')+'</p>'+(pending.length?'<button class="primary" onclick="pick('+orders.indexOf(pending[0])+')">Следующий заказ →</button>':'<p>Все задачи смены закрыты.</p><button onclick="resetDemo()">Начать заново</button>')
+  }
+
+  else if(o.step===0){
+    const slots=intervals()
+    body=choice(o,slots,'Новое время доставки')+'<blockquote>Здравствуйте! Доставка № '+o.num+' задерживается. Извините за перенос. Вам удобно принять воду с '+slots[o.option].replace('–',' до ')+'?</blockquote>'+btn(0,'Предложить перенос',true)
+  } else {
+    body='<b>Ответ покупателя · демо</b><p>Вам подходит доставка '+o.slot+'?</p><div class="row">'+btn(1,'Время подходит',true)+btn(2,'Нужно другое время')+'</div>'
+  }
+
+  if(o.step===1&&wait)body+='<div class="hint">'+btn(4,'Напомнить покупателю')+'</div>'
+
+  const picture=art
+  el('panel').innerHTML='<div class="hero"><div><small>№ '+o.num+' · '+o.owner+'</small><h2>'+o.name+'</h2>'+o.info+'</div>'+picture+'</div><div class="body"><div class="row"><b>'+config.states[o.step]+'</b>'+(o.step!==2?'<em class="'+(wait?'':'good')+'">'+(wait?'Срок наступил':'Проверить в '+fmt(o.due))+'</em>':'')+'</div>'+body+(o.step!==2&&wait&&o.owner!==config.senior?'<div class="transfer">'+btn(3,'Передать старшему')+'</div>':'')+'<details open><summary>История заказа</summary>'+o.log.concat(['Заказ в работе · контроль в '+fmt(rows[idx][2])]).map(s=>'<p>'+s+'</p>').join('')+'</details></div>'
+}
+resetDemo()
+</script></body></html>
